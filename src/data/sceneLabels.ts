@@ -1,3 +1,4 @@
+import { exprText, valueOf, type ExprState } from './expressions'
 import { cmMmText, cmText, mText, mmText } from './measurement'
 import { eqText, isSolvedEq, answerOf, type Eq } from './balance'
 import { AXIS_LABELS, filledCount, getShape as getSymShape, linesText, rotationText, type Axis, type Cells, type ShapeId, type SymMode } from './symmetry'
@@ -110,4 +111,8 @@ export function balanceLabel(eq: Eq, moves: number): string {
 
 export function measurementLabel(mm: number): string {
   return `A 30 centimetre ruler with a bar ${cmMmText(mm)} long: ${mmText(mm)}, ${cmText(mm)}, ${mText(mm)}. Click the ruler or use the buttons to change the length.`
+}
+
+export function expressionLabel(s: ExprState): string {
+  return `${s.n} groups of ${s.a} cubes and ${s.b} loose cubes: the expression ${exprText(s.a, s.b)} with n = ${s.n} comes to ${valueOf(s)}.`
 }

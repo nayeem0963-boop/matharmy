@@ -31,6 +31,7 @@ const TIPS: Record<MathModuleId, string[]> = {
   'add-subtract': ['Stuck on subtracting? Break a ten into ten ones.', 'Ten ones make a ten. Trade them when you add.'],
   multiplication: ['Swap rows and columns: 3 × 4 and 4 × 3 match!', 'Click a cube to skip count up to its row.'],
   'data-graphs': ['The mean shares the total out equally. Try the mean line!', 'Put the counts in order to find the median.'],
+  expressions: ['A variable is a letter that stands for a number. 3n means 3 groups of n.', 'Change n and the total changes, but the expression stays the same.'],
   measurement: ['10 mm make 1 cm, and 100 cm make 1 m.', 'To change cm to mm, multiply by 10.'],
   balance: ['Whatever you do to one side, do to the other. Then the scale stays level.', 'To get x alone, undo what was done to it.'],
   symmetry: ['Fold along the line: if both halves match, it is a line of symmetry.', 'A square has 4 lines of symmetry. How many does a circle have?'],

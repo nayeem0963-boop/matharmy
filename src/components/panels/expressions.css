@@ -1,0 +1,53 @@
+/* Variables and Expressions: steppers */
+.expr-label {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.85);
+  color: #f8fafc;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.expr-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+.expr-row__name {
+  flex: 1;
+}
+.expr-row button {
+  width: 36px;
+  padding: 6px 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-2);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+.expr-row button:hover:not(:disabled) {
+  border-color: var(--module-color);
+}
+.expr-row button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.expr-row strong {
+  min-width: 2ch;
+  text-align: center;
+  font-size: 18px;
+}
+.expr-reset {
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-2);
+  font-size: 13px;
+  cursor: pointer;
+}
+.expr-reset:hover {
+  border-color: var(--module-color);
+}

@@ -23,6 +23,7 @@ export const MODULE_STRAND: Record<MathModuleId, StrandId> = {
   fractions: 'number',
   decimals: 'number',
   integers: 'number',
+  expressions: 'number',
   geometry: 'geometry',
   'area-perimeter': 'geometry',
   angles: 'geometry',

@@ -1,4 +1,4 @@
-export type MathModuleId = 'fractions' | 'geometry' | 'number-sense' | 'add-subtract' | 'multiplication' | 'division' | 'patterns' | 'area-perimeter' | 'decimals' | 'data-graphs' | 'angles' | 'coordinate-plane' | 'integers' | 'probability' | 'symmetry' | 'balance' | 'measurement'
+export type MathModuleId = 'fractions' | 'geometry' | 'number-sense' | 'add-subtract' | 'multiplication' | 'division' | 'patterns' | 'area-perimeter' | 'decimals' | 'data-graphs' | 'angles' | 'coordinate-plane' | 'integers' | 'probability' | 'symmetry' | 'balance' | 'measurement' | 'expressions'
 
 export type MathModuleStatus = 'available' | 'coming-soon'
 
@@ -220,6 +220,18 @@ export const mathModules: MathModule[] = [
     status: 'available',
     color: '#f97316',
     skills: ['Reading a ruler', 'Millimetres, centimetres, metres', 'Converting units', 'Decimals of a metre'],
+  },
+  {
+    id: 'expressions',
+    title: 'Variables and Expressions',
+    tabLabel: 'Variables',
+    tagline: 'n can be any number',
+    description:
+      'See an expression as groups of cubes plus loose ones. Change n and watch the total, find the n that makes it work, and build expressions of your own.',
+    gradeBand: 'Grades 5–7',
+    status: 'available',
+    color: '#d946ef',
+    skills: ['Variables', 'Evaluating expressions', 'Building expressions', 'Patterns in n'],
   },
 ]
 
