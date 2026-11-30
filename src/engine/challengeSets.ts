@@ -2,6 +2,7 @@ import { fractionChallenges, geometryChallenges, isFractionSolved, type Geometry
 import type { FractionChallenge, GeometryChallenge } from '../data/challenges'
 import { addSubtractChallenges, isFinished, type AddSubtractChallenge, type Mat, type Operation } from '../data/addSubtract'
 import type { MathModuleId } from '../data/mathModules'
+import { isMeasureSolved, measureChallenges, type MeasureChallenge } from '../data/measures'
 import { exprChallenges, isExprSolved, type ExprChallenge, type ExprState } from '../data/expressions'
 import { isLengthSolved, lengthChallenges, type LengthChallenge } from '../data/measurement'
 import { balanceChallenges, isBalanceSolved, type BalanceChallenge, type BalanceView } from '../data/balance'
@@ -140,6 +141,12 @@ export const exprSet: ChallengeSet<ExprChallenge, { stateFor: (id: string) => Ex
   isSolved: isExprSolved,
 }
 
+export const measureSet: ChallengeSet<MeasureChallenge, { valueFor: (id: string) => number }> = {
+  module: 'measures',
+  challenges: measureChallenges,
+  isSolved: isMeasureSolved,
+}
+
 /** Every module's challenges (used for badge rules, XP and tier lookups). */
 export const MODULE_CHALLENGES: Record<MathModuleId, ChallengeLike[]> = {
   fractions: fractionSet.challenges,
@@ -160,4 +167,5 @@ export const MODULE_CHALLENGES: Record<MathModuleId, ChallengeLike[]> = {
   balance: balanceSet.challenges,
   measurement: lengthSet.challenges,
   expressions: exprSet.challenges,
+  measures: measureSet.challenges,
 }

@@ -30,6 +30,7 @@ export const MODULE_STRAND: Record<MathModuleId, StrandId> = {
   'coordinate-plane': 'geometry',
   symmetry: 'geometry',
   measurement: 'geometry',
+  measures: 'geometry',
   patterns: 'thinking',
   'data-graphs': 'thinking',
   probability: 'thinking',

@@ -1,4 +1,4 @@
-export type MathModuleId = 'fractions' | 'geometry' | 'number-sense' | 'add-subtract' | 'multiplication' | 'division' | 'patterns' | 'area-perimeter' | 'decimals' | 'data-graphs' | 'angles' | 'coordinate-plane' | 'integers' | 'probability' | 'symmetry' | 'balance' | 'measurement' | 'expressions'
+export type MathModuleId = 'fractions' | 'geometry' | 'number-sense' | 'add-subtract' | 'multiplication' | 'division' | 'patterns' | 'area-perimeter' | 'decimals' | 'data-graphs' | 'angles' | 'coordinate-plane' | 'integers' | 'probability' | 'symmetry' | 'balance' | 'measurement' | 'expressions' | 'measures'
 
 export type MathModuleStatus = 'available' | 'coming-soon'
 
@@ -232,6 +232,18 @@ export const mathModules: MathModule[] = [
     status: 'available',
     color: '#d946ef',
     skills: ['Variables', 'Evaluating expressions', 'Building expressions', 'Patterns in n'],
+  },
+  {
+    id: 'measures',
+    title: 'Mass, Capacity and Time',
+    tabLabel: 'Measures',
+    tagline: 'Scales, jugs and clocks',
+    description:
+      'Weigh on a kitchen scale, pour into a measuring jug and set a clock. Read grams and kilograms, millilitres and litres, and tell the time in words and 24-hour time.',
+    gradeBand: 'Grades 3–5',
+    status: 'available',
+    color: '#ec4899',
+    skills: ['Mass in g and kg', 'Capacity in mL and L', 'Telling the time', '24-hour time'],
   },
 ]
 

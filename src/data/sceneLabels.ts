@@ -1,3 +1,4 @@
+import { MODE_LABELS as MEASURE_MODES, readingText, time24, type MeasureMode } from './measures'
 import { exprText, valueOf, type ExprState } from './expressions'
 import { cmMmText, cmText, mText, mmText } from './measurement'
 import { eqText, isSolvedEq, answerOf, type Eq } from './balance'
@@ -115,4 +116,10 @@ export function measurementLabel(mm: number): string {
 
 export function expressionLabel(s: ExprState): string {
   return `${s.n} groups of ${s.a} cubes and ${s.b} loose cubes: the expression ${exprText(s.a, s.b)} with n = ${s.n} comes to ${valueOf(s)}.`
+}
+
+export function measuresLabel(mode: MeasureMode, value: number): string {
+  const what = mode === 'mass' ? 'A kitchen scale with weights on the pan' : mode === 'capacity' ? 'A measuring jug' : 'An analogue clock'
+  const extra = mode === 'time' ? ` (${time24(value)} in 24-hour time)` : ''
+  return `${what}. ${MEASURE_MODES[mode]}: ${readingText(mode, value)}${extra}. Use the buttons to change it.`
 }

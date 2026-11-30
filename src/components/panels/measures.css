@@ -1,0 +1,34 @@
+/* Mass, Capacity and Time: mode picker, step buttons and clock numerals */
+.clock-number {
+  display: inline-block;
+  color: #0f172a;
+  font-size: 18px;
+  font-weight: 700;
+}
+@media (max-width: 800px) {
+  .clock-number {
+    font-size: 11px;
+  }
+}
+.measures-steps {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.measures-steps button,
+.measures-reset {
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-2);
+  font-size: 13px;
+  cursor: pointer;
+}
+.measures-steps button:hover:not(:disabled),
+.measures-reset:hover {
+  border-color: var(--module-color);
+}
+.measures-steps button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

@@ -21,3 +21,4 @@ export const SymmetryScene = lazy(() => import('../components/scenes/SymmetrySce
 export const BalanceScene = lazy(() => import('../components/scenes/BalanceScene'))
 export const MeasurementScene = lazy(() => import('../components/scenes/MeasurementScene'))
 export const ExpressionScene = lazy(() => import('../components/scenes/ExpressionScene'))
+export const MeasuresScene = lazy(() => import('../components/scenes/MeasuresScene'))
