@@ -456,13 +456,14 @@ Still not built: missions, lessons, student profiles, export/import of progress.
 - **Algebraic Balance** (grades 5-7): a level scale with a·x + b = c·x + d; take away, add and divide both sides (illegal moves are greyed out with a reason), Undo, move count, 6 free puzzles; 12 challenges including move-limited ones (solvable limits proved by a breadth-first search in tests), a badge.
 - **Length and Units** (grades 3-5): a 30 cm ruler with mm and cm marks and a bar set by buttons or by clicking the ruler; the length is shown as cm and mm, mm, cm and m; 12 challenges (exact lengths in other units, scaling, a range), a badge. Mass, capacity and time are still to come.
 - **Variables and Expressions** (grades 5-7): n groups of a cubes plus b loose cubes (a·n + b); change n, a and b with steppers, see the working; 12 challenges (find n for a fixed expression, build an expression that fits one or two points, build a described expression), a badge.
+- **Mass, Capacity and Time** (grades 3-5): a kitchen scale with a dial, a measuring jug and an analogue clock, each holding one whole number (g, mL, minutes since midnight); readings in two units, the time in 12-hour, 24-hour and words; 12 challenges (am/pm-agnostic o'clock ones, 24-hour and elapsed-time ones), a badge.
 - **Stale preview tabs**: after a deploy, a tab opened earlier could not load scene chunks; `main.tsx` now reloads once on `vite:preloadError`.
 - **Welcome page organised**: module cards grouped under the three curriculum strands (Number and Operations, Geometry and Measurement, Mathematical Thinking), sorted by starting grade, with an All / 1-2 / 3-4 / 5-7 grade filter. The card design is unchanged. A type-checked map makes adding a module without choosing its strand an error.
 - With ten module tabs the header now scrolls sideways in one row (it had grown to 224 px tall when wrapped) and keeps the active tab in view.
 - XP and level meter in the header; the Captain companion; per-component styles; text descriptions of the 3D scenes.
 
 ### Suggested next steps
-1. Next modules in value order: mass, capacity and time (more of Measurement), then Word Problems.
+1. Next modules in value order: Word Problems, then Money and Fractions of Quantities.
 2. Missions and lessons on top of the stored `missions` / `lessons` containers.
 3. Progress export/import (JSON file) so a learner can move devices without a backend.
 4. A real-device performance and screen-reader pass.

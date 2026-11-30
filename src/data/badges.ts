@@ -180,6 +180,13 @@ export const BADGES: BadgeDef[] = [
     earned: (c) => allIn(c, 'expressions'),
   },
   {
+    id: 'measure-master',
+    icon: '⏱️',
+    title: 'Measure Master',
+    description: 'Solve all Mass, Capacity and Time challenges.',
+    earned: (c) => allIn(c, 'measures'),
+  },
+  {
     id: 'hot-streak',
     icon: '🔥',
     title: 'Hot Streak',
