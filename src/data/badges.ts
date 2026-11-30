@@ -159,6 +159,13 @@ export const BADGES: BadgeDef[] = [
     earned: (c) => allIn(c, 'symmetry'),
   },
   {
+    id: 'balance-master',
+    icon: '⚖️',
+    title: 'Balance Master',
+    description: 'Solve all Algebraic Balance challenges.',
+    earned: (c) => allIn(c, 'balance'),
+  },
+  {
     id: 'hot-streak',
     icon: '🔥',
     title: 'Hot Streak',

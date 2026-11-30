@@ -1,4 +1,4 @@
-export type MathModuleId = 'fractions' | 'geometry' | 'number-sense' | 'add-subtract' | 'multiplication' | 'division' | 'patterns' | 'area-perimeter' | 'decimals' | 'data-graphs' | 'angles' | 'coordinate-plane' | 'integers' | 'probability' | 'symmetry'
+export type MathModuleId = 'fractions' | 'geometry' | 'number-sense' | 'add-subtract' | 'multiplication' | 'division' | 'patterns' | 'area-perimeter' | 'decimals' | 'data-graphs' | 'angles' | 'coordinate-plane' | 'integers' | 'probability' | 'symmetry' | 'balance'
 
 export type MathModuleStatus = 'available' | 'coming-soon'
 
@@ -196,6 +196,18 @@ export const mathModules: MathModule[] = [
     status: 'available',
     color: '#34d399',
     skills: ['Lines of symmetry', 'Rotational symmetry', 'Reflection', 'Mirror patterns'],
+  },
+  {
+    id: 'balance',
+    title: 'Algebraic Balance',
+    tabLabel: 'Balance',
+    tagline: 'Keep the scale level',
+    description:
+      'Weigh the unknown x on a balance scale. Do the same to both sides to get x on its own and solve one-step, two-step and two-sided equations.',
+    gradeBand: 'Grades 5–7',
+    status: 'available',
+    color: '#f43f5e',
+    skills: ['Unknown numbers', 'Equations', 'Inverse operations', 'Balancing both sides'],
   },
 ]
 

@@ -2,6 +2,7 @@ import { fractionChallenges, geometryChallenges, isFractionSolved, type Geometry
 import type { FractionChallenge, GeometryChallenge } from '../data/challenges'
 import { addSubtractChallenges, isFinished, type AddSubtractChallenge, type Mat, type Operation } from '../data/addSubtract'
 import type { MathModuleId } from '../data/mathModules'
+import { balanceChallenges, isBalanceSolved, type BalanceChallenge, type BalanceView } from '../data/balance'
 import { isSymSolved, symChallenges, type SymChallenge, type SymView } from '../data/symmetry'
 import { isSpinnerSolved, spinnerChallenges, type SpinnerChallenge, type SpinnerState } from '../data/probability'
 import { intChallenges, isIntSolved, type IntChallenge, type IntState } from '../data/integers'
@@ -119,6 +120,12 @@ export const symmetrySet: ChallengeSet<SymChallenge, SymView> = {
   isSolved: isSymSolved,
 }
 
+export const balanceSet: ChallengeSet<BalanceChallenge, BalanceView> = {
+  module: 'balance',
+  challenges: balanceChallenges,
+  isSolved: isBalanceSolved,
+}
+
 /** Every module's challenges (used for badge rules, XP and tier lookups). */
 export const MODULE_CHALLENGES: Record<MathModuleId, ChallengeLike[]> = {
   fractions: fractionSet.challenges,
@@ -136,4 +143,5 @@ export const MODULE_CHALLENGES: Record<MathModuleId, ChallengeLike[]> = {
   integers: integerSet.challenges,
   probability: spinnerSet.challenges,
   symmetry: symmetrySet.challenges,
+  balance: balanceSet.challenges,
 }

@@ -453,12 +453,13 @@ Still not built: missions, lessons, student profiles, export/import of progress.
 - **Integers and Number Lines** (grades 5-7): a -10..10 number line (red negative side, blue positive side) with two points to compare (absolute value, opposite, order, distance apart) and an add/subtract view that draws the hop and explains why subtracting a negative moves right, 12 challenges, a badge.
 - **Probability** (grades 4-7): a spinner with 0-6 red, blue and green sectors, theoretical chance as a fraction, percent and word (impossible to certain), spins from a seeded stream with a bar per colour and a line for the expected count, 12 challenges, a badge.
 - **Symmetry** (grades 3-7): twelve shapes drawn flat with their lines of symmetry and the order of rotation (checked by reflection tests), and a 6x6 mirror pattern (up and down, across, diagonal) where mismatched tiles show red and the learner fixes the picture; 12 challenges, a badge.
+- **Algebraic Balance** (grades 5-7): a level scale with a·x + b = c·x + d; take away, add and divide both sides (illegal moves are greyed out with a reason), Undo, move count, 6 free puzzles; 12 challenges including move-limited ones (solvable limits proved by a breadth-first search in tests), a badge.
 - **Welcome page organised**: module cards grouped under the three curriculum strands (Number and Operations, Geometry and Measurement, Mathematical Thinking), sorted by starting grade, with an All / 1-2 / 3-4 / 5-7 grade filter. The card design is unchanged. A type-checked map makes adding a module without choosing its strand an error.
 - With ten module tabs the header now scrolls sideways in one row (it had grown to 224 px tall when wrapped) and keeps the active tab in view.
 - XP and level meter in the header; the Captain companion; per-component styles; text descriptions of the 3D scenes.
 
 ### Suggested next steps
-1. Next modules in value order: Algebraic Balance, Measurement, then Variables and Expressions.
+1. Next modules in value order: Measurement, then Variables and Expressions.
 2. Missions and lessons on top of the stored `missions` / `lessons` containers.
 3. Progress export/import (JSON file) so a learner can move devices without a backend.
 4. A real-device performance and screen-reader pass.
