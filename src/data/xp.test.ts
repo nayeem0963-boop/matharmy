@@ -30,10 +30,10 @@ describe('xp and levels', () => {
     expect(top).toEqual({ level: MAX_LEVEL, into: 5000, span: 0 })
   })
 
-  it('all current challenges are worth 3600 XP', () => {
+  it('all current challenges are worth 3840 XP', () => {
     const total = Object.values(MODULE_CHALLENGES)
       .flat()
       .reduce((n, c) => n + XP_BY_TIER[c.tier], 0)
-    expect(total).toBe(3600)
+    expect(total).toBe(3840)
   })
 })

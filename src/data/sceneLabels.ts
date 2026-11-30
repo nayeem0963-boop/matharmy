@@ -1,3 +1,4 @@
+import { eqText, isSolvedEq, answerOf, type Eq } from './balance'
 import { AXIS_LABELS, filledCount, getShape as getSymShape, linesText, rotationText, type Axis, type Cells, type ShapeId, type SymMode } from './symmetry'
 import { COLOURS, percentText as chancePercent, probabilityFraction, totalSectors, type SpinnerState, type Tally } from './probability'
 import { compareText, distanceBetween, expressionText, moveWords, signed, type IntState } from './integers'
@@ -99,4 +100,9 @@ export function symmetryLabel(mode: SymMode, shapeId: ShapeId, cells: Cells, axe
   }
   const match = badPairs === 0 ? 'Both sides match: the pattern is symmetric.' : `${badPairs} ${badPairs === 1 ? 'pair of tiles does' : 'pairs of tiles do'} not match across the mirror line.`
   return `A 6 by 6 pattern of tiles with ${filledCount(cells)} on and a yellow mirror line (${axes.map((a) => AXIS_LABELS[a].toLowerCase()).join(' and ')}). ${match} Click a tile to turn it on or off.`
+}
+
+export function balanceLabel(eq: Eq, moves: number): string {
+  const state = isSolvedEq(eq) ? `x is on its own: x = ${answerOf(eq)}.` : 'x is still hiding.'
+  return `A level balance scale showing ${eqText(eq)}. Rose blocks are x, yellow blocks are ones. ${state} ${moves} ${moves === 1 ? 'move' : 'moves'} so far.`
 }
