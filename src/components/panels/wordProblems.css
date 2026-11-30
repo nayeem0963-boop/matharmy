@@ -1,0 +1,83 @@
+/* Word Problems: story card, number chips, operation and answer controls */
+.story-label,
+.story-note {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.85);
+  color: #f8fafc;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.story-note {
+  font-weight: 500;
+}
+.story-card {
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-2);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.story-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+}
+.story-chips,
+.story-ops,
+.story-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.story-chips button,
+.story-ops button,
+.story-steps button,
+.story-nav button,
+.story-reset {
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-2);
+  font-size: 14px;
+  cursor: pointer;
+}
+.story-chips button[aria-pressed='true'],
+.story-ops button[aria-pressed='true'] {
+  border-color: var(--module-color);
+  background: rgba(99, 102, 241, 0.22);
+  font-weight: 700;
+}
+.story-ops button {
+  min-width: 56px;
+  font-size: 18px;
+}
+.story-steps button:hover,
+.story-chips button:hover,
+.story-ops button:hover,
+.story-nav button:hover:not(:disabled),
+.story-reset:hover {
+  border-color: var(--module-color);
+}
+.story-nav button:disabled,
+.story-steps button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.story-answer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+.story-answer strong {
+  min-width: 3ch;
+  text-align: center;
+  font-size: 20px;
+}
