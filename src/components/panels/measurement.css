@@ -1,0 +1,43 @@
+/* Length and Units: step buttons and readouts */
+.measure-label {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(15, 23, 42, 0.85);
+  color: #f8fafc;
+  font-size: 12px;
+  font-weight: 700;
+}
+.measure-steps {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.measure-steps button,
+.measure-actions button {
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-2);
+  font-size: 13px;
+  cursor: pointer;
+}
+.measure-steps button:hover:not(:disabled),
+.measure-actions button:hover {
+  border-color: var(--module-color);
+}
+.measure-steps button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.measure-actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px;
+}
+@media (max-width: 800px) {
+  .measure-label {
+    padding: 0 3px;
+    font-size: 9px;
+  }
+}

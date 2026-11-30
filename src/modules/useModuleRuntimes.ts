@@ -11,6 +11,7 @@ import { useMultiplicationModule } from './multiplication/useMultiplicationModul
 import { usePatternsModule } from './patterns/usePatternsModule'
 import { useIntegersModule } from './integers/useIntegersModule'
 import { useProbabilityModule } from './probability/useProbabilityModule'
+import { useMeasurementModule } from './measurement/useMeasurementModule'
 import { useBalanceModule } from './balance/useBalanceModule'
 import { useSymmetryModule } from './symmetry/useSymmetryModule'
 import { useNumberSenseModule } from './number-sense/useNumberSenseModule'
@@ -38,5 +39,6 @@ export function useModuleRuntimes(progress: ProgressApi): ModuleRuntimes {
   const probability = useProbabilityModule(progress)
   const symmetry = useSymmetryModule(progress)
   const balance = useBalanceModule(progress)
-  return { fractions, geometry, 'number-sense': numberSense, 'add-subtract': addSubtract, multiplication, division, patterns, 'area-perimeter': areaPerimeter, decimals, 'data-graphs': dataGraphs, angles, 'coordinate-plane': coordinatePlane, integers, probability, symmetry, balance }
+  const measurement = useMeasurementModule(progress)
+  return { fractions, geometry, 'number-sense': numberSense, 'add-subtract': addSubtract, multiplication, division, patterns, 'area-perimeter': areaPerimeter, decimals, 'data-graphs': dataGraphs, angles, 'coordinate-plane': coordinatePlane, integers, probability, symmetry, balance, measurement }
 }

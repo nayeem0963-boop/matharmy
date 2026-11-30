@@ -25,7 +25,7 @@ describe('defaultProgress', () => {
     expect(p.soundOn).toBe(true)
     expect(p.lastView).toBe('welcome')
     for (const m of Object.values(p.modules)) expect(m).toEqual({ solved: [], tier: 'easy', streak: 0, bestStreak: 0 })
-    expect(Object.keys(p.modules)).toEqual(['fractions', 'geometry', 'number-sense', 'add-subtract', 'multiplication', 'division', 'patterns', 'area-perimeter', 'decimals', 'data-graphs', 'angles', 'coordinate-plane', 'integers', 'probability', 'symmetry', 'balance'])
+    expect(Object.keys(p.modules)).toEqual(['fractions', 'geometry', 'number-sense', 'add-subtract', 'multiplication', 'division', 'patterns', 'area-perimeter', 'decimals', 'data-graphs', 'angles', 'coordinate-plane', 'integers', 'probability', 'symmetry', 'balance', 'measurement'])
   })
   it('returns a fresh object every call', () => {
     expect(defaultProgress()).not.toBe(defaultProgress())
@@ -79,7 +79,7 @@ describe('migrateProgress', () => {
       lastView: 'number-sense',
       updatedAt: 222,
     }
-    // modules added later (Add & Subtract, Multiplication Arrays, Division, Patterns, Area, Decimals, Graphs, Angles, Coordinates, Integers, Probability, Symmetry, Balance) start empty
+    // modules added later (Add & Subtract, Multiplication Arrays, Division, Patterns, Area, Decimals, Graphs, Angles, Coordinates, Integers, Probability, Symmetry, Balance, Length) start empty
     expect(migrateProgress(v2)).toEqual({
       ...v2,
       version: 3,
@@ -101,6 +101,7 @@ describe('migrateProgress', () => {
         probability: { solved: [], tier: 'easy', streak: 0, bestStreak: 0 },
         symmetry: { solved: [], tier: 'easy', streak: 0, bestStreak: 0 },
         balance: { solved: [], tier: 'easy', streak: 0, bestStreak: 0 },
+        measurement: { solved: [], tier: 'easy', streak: 0, bestStreak: 0 },
       },
     })
   })
