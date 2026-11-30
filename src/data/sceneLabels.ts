@@ -1,3 +1,4 @@
+import { cmMmText, cmText, mText, mmText } from './measurement'
 import { eqText, isSolvedEq, answerOf, type Eq } from './balance'
 import { AXIS_LABELS, filledCount, getShape as getSymShape, linesText, rotationText, type Axis, type Cells, type ShapeId, type SymMode } from './symmetry'
 import { COLOURS, percentText as chancePercent, probabilityFraction, totalSectors, type SpinnerState, type Tally } from './probability'
@@ -105,4 +106,8 @@ export function symmetryLabel(mode: SymMode, shapeId: ShapeId, cells: Cells, axe
 export function balanceLabel(eq: Eq, moves: number): string {
   const state = isSolvedEq(eq) ? `x is on its own: x = ${answerOf(eq)}.` : 'x is still hiding.'
   return `A level balance scale showing ${eqText(eq)}. Rose blocks are x, yellow blocks are ones. ${state} ${moves} ${moves === 1 ? 'move' : 'moves'} so far.`
+}
+
+export function measurementLabel(mm: number): string {
+  return `A 30 centimetre ruler with a bar ${cmMmText(mm)} long: ${mmText(mm)}, ${cmText(mm)}, ${mText(mm)}. Click the ruler or use the buttons to change the length.`
 }

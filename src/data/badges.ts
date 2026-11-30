@@ -166,6 +166,13 @@ export const BADGES: BadgeDef[] = [
     earned: (c) => allIn(c, 'balance'),
   },
   {
+    id: 'ruler-pro',
+    icon: '📏',
+    title: 'Ruler Pro',
+    description: 'Solve all Length and Units challenges.',
+    earned: (c) => allIn(c, 'measurement'),
+  },
+  {
     id: 'hot-streak',
     icon: '🔥',
     title: 'Hot Streak',

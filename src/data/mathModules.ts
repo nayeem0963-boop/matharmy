@@ -1,4 +1,4 @@
-export type MathModuleId = 'fractions' | 'geometry' | 'number-sense' | 'add-subtract' | 'multiplication' | 'division' | 'patterns' | 'area-perimeter' | 'decimals' | 'data-graphs' | 'angles' | 'coordinate-plane' | 'integers' | 'probability' | 'symmetry' | 'balance'
+export type MathModuleId = 'fractions' | 'geometry' | 'number-sense' | 'add-subtract' | 'multiplication' | 'division' | 'patterns' | 'area-perimeter' | 'decimals' | 'data-graphs' | 'angles' | 'coordinate-plane' | 'integers' | 'probability' | 'symmetry' | 'balance' | 'measurement'
 
 export type MathModuleStatus = 'available' | 'coming-soon'
 
@@ -208,6 +208,18 @@ export const mathModules: MathModule[] = [
     status: 'available',
     color: '#f43f5e',
     skills: ['Unknown numbers', 'Equations', 'Inverse operations', 'Balancing both sides'],
+  },
+  {
+    id: 'measurement',
+    title: 'Length and Units',
+    tabLabel: 'Length',
+    tagline: 'Measure in mm, cm and m',
+    description:
+      'Read a ruler and change a bar to any length. See the same length in millimetres, centimetres and metres, and learn how the units fit together.',
+    gradeBand: 'Grades 3–5',
+    status: 'available',
+    color: '#f97316',
+    skills: ['Reading a ruler', 'Millimetres, centimetres, metres', 'Converting units', 'Decimals of a metre'],
   },
 ]
 
