@@ -455,12 +455,14 @@ Still not built: missions, lessons, student profiles, export/import of progress.
 - **Symmetry** (grades 3-7): twelve shapes drawn flat with their lines of symmetry and the order of rotation (checked by reflection tests), and a 6x6 mirror pattern (up and down, across, diagonal) where mismatched tiles show red and the learner fixes the picture; 12 challenges, a badge.
 - **Algebraic Balance** (grades 5-7): a level scale with a·x + b = c·x + d; take away, add and divide both sides (illegal moves are greyed out with a reason), Undo, move count, 6 free puzzles; 12 challenges including move-limited ones (solvable limits proved by a breadth-first search in tests), a badge.
 - **Length and Units** (grades 3-5): a 30 cm ruler with mm and cm marks and a bar set by buttons or by clicking the ruler; the length is shown as cm and mm, mm, cm and m; 12 challenges (exact lengths in other units, scaling, a range), a badge. Mass, capacity and time are still to come.
+- **Variables and Expressions** (grades 5-7): n groups of a cubes plus b loose cubes (a·n + b); change n, a and b with steppers, see the working; 12 challenges (find n for a fixed expression, build an expression that fits one or two points, build a described expression), a badge.
+- **Stale preview tabs**: after a deploy, a tab opened earlier could not load scene chunks; `main.tsx` now reloads once on `vite:preloadError`.
 - **Welcome page organised**: module cards grouped under the three curriculum strands (Number and Operations, Geometry and Measurement, Mathematical Thinking), sorted by starting grade, with an All / 1-2 / 3-4 / 5-7 grade filter. The card design is unchanged. A type-checked map makes adding a module without choosing its strand an error.
 - With ten module tabs the header now scrolls sideways in one row (it had grown to 224 px tall when wrapped) and keeps the active tab in view.
 - XP and level meter in the header; the Captain companion; per-component styles; text descriptions of the 3D scenes.
 
 ### Suggested next steps
-1. Next modules in value order: Variables and Expressions, then mass, capacity and time (more of Measurement).
+1. Next modules in value order: mass, capacity and time (more of Measurement), then Word Problems.
 2. Missions and lessons on top of the stored `missions` / `lessons` containers.
 3. Progress export/import (JSON file) so a learner can move devices without a backend.
 4. A real-device performance and screen-reader pass.

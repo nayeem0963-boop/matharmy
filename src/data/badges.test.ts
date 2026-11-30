@@ -18,6 +18,7 @@ import { spinnerChallenges } from './probability'
 import { symChallenges } from './symmetry'
 import { balanceChallenges } from './balance'
 import { lengthChallenges } from './measurement'
+import { exprChallenges } from './expressions'
 import { graphChallenges } from './dataGraphs'
 import { decimalChallenges } from './decimals'
 import { patternChallenges } from './patterns'
@@ -26,7 +27,7 @@ import { numberSenseChallenges } from './placeValue'
 
 const ids = (list: { id: string }[]) => list.map((c) => c.id)
 const empty = (): BadgeContext => ({
-  solved: { fractions: [], geometry: [], 'number-sense': [], 'add-subtract': [], multiplication: [], division: [], patterns: [], 'area-perimeter': [], decimals: [], 'data-graphs': [], angles: [], 'coordinate-plane': [], integers: [], probability: [], symmetry: [], balance: [], measurement: [] },
+  solved: { fractions: [], geometry: [], 'number-sense': [], 'add-subtract': [], multiplication: [], division: [], patterns: [], 'area-perimeter': [], decimals: [], 'data-graphs': [], angles: [], 'coordinate-plane': [], integers: [], probability: [], symmetry: [], balance: [], measurement: [], expressions: [] },
   bestStreak: 0,
 })
 const earned = (ctx: BadgeContext) => evaluateBadges(ctx)
@@ -35,7 +36,7 @@ describe('badge catalogue', () => {
   it('keeps the saved-progress badge ids unchanged', () => {
     expect(BADGE_IDS).toEqual([
       'first-steps', 'fraction-finder', 'fraction-master', 'shape-shifter', 'geometry-master',
-      'place-value-pro', 'add-subtract-pro', 'array-architect', 'fair-sharer', 'pattern-spotter', 'area-ace', 'decimal-detective', 'graph-guru', 'angle-ace', 'plane-pilot', 'integer-explorer', 'chance-champion', 'symmetry-star', 'balance-master', 'ruler-pro', 'hot-streak', 'unstoppable', 'hard-mode-hero', 'matharmy-general',
+      'place-value-pro', 'add-subtract-pro', 'array-architect', 'fair-sharer', 'pattern-spotter', 'area-ace', 'decimal-detective', 'graph-guru', 'angle-ace', 'plane-pilot', 'integer-explorer', 'chance-champion', 'symmetry-star', 'balance-master', 'ruler-pro', 'variable-voyager', 'hot-streak', 'unstoppable', 'hard-mode-hero', 'matharmy-general',
     ])
   })
   it('has unique ids and complete metadata', () => {
@@ -66,6 +67,7 @@ describe('badge catalogue', () => {
     expect(ids(MODULE_CHALLENGES.symmetry)).toEqual(ids(symChallenges))
     expect(ids(MODULE_CHALLENGES.balance)).toEqual(ids(balanceChallenges))
     expect(ids(MODULE_CHALLENGES.measurement)).toEqual(ids(lengthChallenges))
+    expect(ids(MODULE_CHALLENGES.expressions)).toEqual(ids(exprChallenges))
   })
 })
 
@@ -251,6 +253,14 @@ describe('badge rules', () => {
     expect(earned(c)).toContain('ruler-pro')
   })
 
+  it('Variable Voyager needs every Variables and Expressions challenge', () => {
+    const c = empty()
+    c.solved.expressions = ids(exprChallenges).slice(1)
+    expect(earned(c)).not.toContain('variable-voyager')
+    c.solved.expressions = ids(exprChallenges)
+    expect(earned(c)).toContain('variable-voyager')
+  })
+
   it('MathArmy General needs every challenge in every module, and then earns every badge except streak-only ones that need the streak', () => {
     const c = empty()
     c.solved = {
@@ -271,6 +281,7 @@ describe('badge rules', () => {
       symmetry: ids(symChallenges),
       balance: ids(balanceChallenges),
       measurement: ids(lengthChallenges),
+      expressions: ids(exprChallenges),
     }
     expect(earned(c)).toContain('matharmy-general')
     c.solved.geometry = c.solved.geometry.slice(1)

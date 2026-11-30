@@ -173,6 +173,13 @@ export const BADGES: BadgeDef[] = [
     earned: (c) => allIn(c, 'measurement'),
   },
   {
+    id: 'variable-voyager',
+    icon: '🔤',
+    title: 'Variable Voyager',
+    description: 'Solve all Variables and Expressions challenges.',
+    earned: (c) => allIn(c, 'expressions'),
+  },
+  {
     id: 'hot-streak',
     icon: '🔥',
     title: 'Hot Streak',
