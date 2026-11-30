@@ -24,6 +24,7 @@ export const MODULE_STRAND: Record<MathModuleId, StrandId> = {
   decimals: 'number',
   integers: 'number',
   expressions: 'number',
+  'word-problems': 'number',
   geometry: 'geometry',
   'area-perimeter': 'geometry',
   angles: 'geometry',

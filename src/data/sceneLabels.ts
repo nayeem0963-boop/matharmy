@@ -1,3 +1,4 @@
+import { equationText, type WordProblem, type WorkState } from './wordProblems'
 import { MODE_LABELS as MEASURE_MODES, readingText, time24, type MeasureMode } from './measures'
 import { exprText, valueOf, type ExprState } from './expressions'
 import { cmMmText, cmText, mText, mmText } from './measurement'
@@ -122,4 +123,8 @@ export function measuresLabel(mode: MeasureMode, value: number): string {
   const what = mode === 'mass' ? 'A kitchen scale with weights on the pan' : mode === 'capacity' ? 'A measuring jug' : 'An analogue clock'
   const extra = mode === 'time' ? ` (${time24(value)} in 24-hour time)` : ''
   return `${what}. ${MEASURE_MODES[mode]}: ${readingText(mode, value)}${extra}. Use the buttons to change it.`
+}
+
+export function storyLabel(p: WordProblem, w: WorkState): string {
+  return `A bar model for the story: ${p.story} Your equation so far: ${equationText(w)}.`
 }

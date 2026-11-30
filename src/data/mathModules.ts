@@ -1,4 +1,4 @@
-export type MathModuleId = 'fractions' | 'geometry' | 'number-sense' | 'add-subtract' | 'multiplication' | 'division' | 'patterns' | 'area-perimeter' | 'decimals' | 'data-graphs' | 'angles' | 'coordinate-plane' | 'integers' | 'probability' | 'symmetry' | 'balance' | 'measurement' | 'expressions' | 'measures'
+export type MathModuleId = 'fractions' | 'geometry' | 'number-sense' | 'add-subtract' | 'multiplication' | 'division' | 'patterns' | 'area-perimeter' | 'decimals' | 'data-graphs' | 'angles' | 'coordinate-plane' | 'integers' | 'probability' | 'symmetry' | 'balance' | 'measurement' | 'expressions' | 'measures' | 'word-problems'
 
 export type MathModuleStatus = 'available' | 'coming-soon'
 
@@ -244,6 +244,18 @@ export const mathModules: MathModule[] = [
     status: 'available',
     color: '#ec4899',
     skills: ['Mass in g and kg', 'Capacity in mL and L', 'Telling the time', '24-hour time'],
+  },
+  {
+    id: 'word-problems',
+    title: 'Word Problems',
+    tabLabel: 'Stories',
+    tagline: 'Which operation fits?',
+    description:
+      'Read a short story, pick the numbers that matter, choose add, take away, multiply or divide, and work out the answer. Watch the bar model show what you chose.',
+    gradeBand: 'Grades 3–5',
+    status: 'available',
+    color: '#6366f1',
+    skills: ['Choosing the operation', 'Key words', 'Extra information', 'Checking the answer'],
   },
 ]
 

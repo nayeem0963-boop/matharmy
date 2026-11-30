@@ -187,6 +187,13 @@ export const BADGES: BadgeDef[] = [
     earned: (c) => allIn(c, 'measures'),
   },
   {
+    id: 'story-solver',
+    icon: '📖',
+    title: 'Story Solver',
+    description: 'Solve all Word Problems.',
+    earned: (c) => allIn(c, 'word-problems'),
+  },
+  {
     id: 'hot-streak',
     icon: '🔥',
     title: 'Hot Streak',

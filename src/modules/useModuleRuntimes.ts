@@ -11,6 +11,7 @@ import { useMultiplicationModule } from './multiplication/useMultiplicationModul
 import { usePatternsModule } from './patterns/usePatternsModule'
 import { useIntegersModule } from './integers/useIntegersModule'
 import { useProbabilityModule } from './probability/useProbabilityModule'
+import { useWordProblemsModule } from './wordProblems/useWordProblemsModule'
 import { useMeasuresModule } from './measures/useMeasuresModule'
 import { useExpressionModule } from './expressions/useExpressionModule'
 import { useMeasurementModule } from './measurement/useMeasurementModule'
@@ -44,5 +45,6 @@ export function useModuleRuntimes(progress: ProgressApi): ModuleRuntimes {
   const measurement = useMeasurementModule(progress)
   const expressions = useExpressionModule(progress)
   const measures = useMeasuresModule(progress)
-  return { fractions, geometry, 'number-sense': numberSense, 'add-subtract': addSubtract, multiplication, division, patterns, 'area-perimeter': areaPerimeter, decimals, 'data-graphs': dataGraphs, angles, 'coordinate-plane': coordinatePlane, integers, probability, symmetry, balance, measurement, expressions, measures }
+  const wordProblems = useWordProblemsModule(progress)
+  return { fractions, geometry, 'number-sense': numberSense, 'add-subtract': addSubtract, multiplication, division, patterns, 'area-perimeter': areaPerimeter, decimals, 'data-graphs': dataGraphs, angles, 'coordinate-plane': coordinatePlane, integers, probability, symmetry, balance, measurement, expressions, measures, 'word-problems': wordProblems }
 }
